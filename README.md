@@ -72,5 +72,4 @@ python3 src/graficos.py                  # gráficos -> resultados/
 
 ## Uso de IA
 
-Se usó Claude (Anthropic) como apoyo. El detalle de cada uso está en el informe
-y las evidencias en la carpeta `evidencias_IA/`.
+Se usó Claude (Anthropic) como apoyo. El detalle de cada uso está en el informe.
