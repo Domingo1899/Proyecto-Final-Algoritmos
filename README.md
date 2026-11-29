@@ -5,6 +5,7 @@ con un vehículo de capacidad limitada y tiempo máximo: solución exacta vs.
 heurística en Python.
 
 **Integrantes:** Domingo Leiva, Facundo Diaz, Santiago Alba, Marcos Devincenzi
+**Docente:** Diego Fernandez
 
 ## El problema
 
